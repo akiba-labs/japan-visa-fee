@@ -6,7 +6,7 @@ Free calculator for Japan's residence permit fees (在留許可手数料) revise
 - Calculator (GitHub Pages): https://akiba-labs.github.io/japan-visa-fee/
 - API: `GET/POST /api/fee`, `GET /api/rules`
 - Agent docs: `/llms.txt`, `/openapi.json`, `/.well-known/ai-plugin.json`
-- MCP tool: `japan_visa_fee_check` on https://free-agent-tools.vercel.app/mcp
+- MCP tool: `japan_visa_fee_check`. Agent API: coming back soon
 
 **Educational estimate, not immigration or legal advice.** ISA decides the period granted; the postcard or payment email is final.
 

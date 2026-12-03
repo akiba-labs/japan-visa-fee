@@ -103,7 +103,7 @@ const faq: FaqItem[] = [
     q: "Is there a free Japan visa fee calculator API for AI agents?",
     a: isGithubPages
       ? API_PAUSED_NOTE
-      : `Yes. Free, no key, CORS open: GET ${PUBLIC_URL}/api/fee?permit=extension&grantedMonths=12&method=counter returns the fee, stamps, online price, and sources. Full table at ${PUBLIC_URL}/api/rules, OpenAPI at ${PUBLIC_URL}/openapi.json, and the japan_visa_fee_check tool on https://free-agent-tools.vercel.app/mcp.`,
+      : `Yes. Free, no key, CORS open: GET ${PUBLIC_URL}/api/fee?permit=extension&grantedMonths=12&method=counter returns the fee, stamps, online price, and sources. Full table at ${PUBLIC_URL}/api/rules, OpenAPI at ${PUBLIC_URL}/openapi.json, and the japan_visa_fee_check tool. Agent API: coming back soon.`,
   },
 ];
 
@@ -184,11 +184,7 @@ export default function HomePage() {
             JSON. Also{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/api/rules">/api/rules</a>,{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/openapi.json">/openapi.json</a>,{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>, and the MCP tool on{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="https://free-agent-tools.vercel.app/" target="_blank" rel="noopener noreferrer">
-              free-agent-tools
-            </a>
-            .
+            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>. Agent API: coming back soon.
           </p>
         )}
       </section>
