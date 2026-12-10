@@ -14,6 +14,7 @@ function pagesTool(name: string, label: string): { href: string; label: string }
 }
 
 export const SIBLING_TOOLS = [
+  pagesTool("japan-2027-arrival", "Japan 2027 Arrival Changes"),
   pagesTool("japan-tax-free-refund", "Japan Tax-Free Refund"),
   pagesTool("japan-trip-brain", "Japan Trip Brain"),
   pagesTool("japan-luggage", "Japan Luggage Check"),
