@@ -43,7 +43,7 @@ export const SIBLING_TOOLS = [
   pagesTool("japan-jlpt-check", "Japan JLPT Level Check"),
   pagesTool("japan-graduate-visa", "Japan Graduate Visa Check"),
   pagesTool("pitch-roast", "Pitch Roast"),
-  pagesTool("fund-fix-flee", "Founder Scorecard"),
+  pagesTool("founder-scorecard", "Founder Scorecard"),
   pagesTool("saas-bill-cutter", "SaaS Bill Cutter"),
   pagesTool("ads-risk-check", "Ads Risk Check"),
 ];
